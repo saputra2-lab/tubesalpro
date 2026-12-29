@@ -124,7 +124,7 @@ public class Tubes {
         System.out.println("Sisa saldo: Rp" + (pemasukan - pengeluaran));
     }
 
-    public static void bubbleSort(ArrayList<Integer> data) {
+    public static void bubbleSort1(ArrayList<Integer> data) {
         for (int i = 0; i < data.size() - 1; i++) {
             for (int j = 0; j < data.size() - 1 - i; j++) {
                 if (data.get(j) > data.get(j + 1)) {
@@ -134,6 +134,17 @@ public class Tubes {
                 }
             }
         }
+    }
+        public static void bubbleSort2(ArrayList<Integer> data) {
+            for (int i = 0; i < data.size() - 1; i++) {
+                for (int j = 0; j < data.size() - 1 - i; j++) {
+                    if (data.get(j) < data.get(j + 1)) {
+                        int temp = data.get(j);
+                        data.set(j, data.get(j + 1));
+                        data.set(j + 1, sementara);
+                    }
+                }
+            }
     }
 
     public static int binarySearch(ArrayList<Integer> data, int cari) {
